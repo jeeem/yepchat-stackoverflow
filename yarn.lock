@@ -3312,6 +3312,11 @@ chrome-trace-event@^1.0.2:
   dependencies:
     tslib "^1.9.0"
 
+chunk-reload@^0.1.1:
+  version "0.1.1"
+  resolved "https://registry.yarnpkg.com/chunk-reload/-/chunk-reload-0.1.1.tgz#6e5fb629448b48979a00a81dac588fd162805541"
+  integrity sha512-FV5WYlHsOg6nPmjHGJ61Sof2dmB3trcB4KHmXTuOnjkCk/6DTk8bm9/hetIICbiS8BTlAckN2ZoqskjyoVzkLQ==
+
 ci-info@^2.0.0:
   version "2.0.0"
   resolved "https://registry.yarnpkg.com/ci-info/-/ci-info-2.0.0.tgz#67a9e964be31a51e15e5010d58e6f12834002f46"
